@@ -12,6 +12,8 @@ The intent of this goal is to provide baseline functionality that other develope
 * [VVOSCQueryProtocol.framework](https://github.com/Vidvox/VVOSCQueryProtocol) is a Cocoa framework that we wrote and maintain which fully implements the OSCQuery protocol.  We also wrote and support a number of basic user-facing OSCQuery utilities, including an interactive browser, and some helper apps that create OSCQuery servers for other apps that only support OSC or MIDI.  [These utilities can be downloaded here](https://github.com/Vidvox/VVOSCQueryProtocol/releases).
 * The [oscqueryhtml project](https://github.com/Vidvox/oscqueryhtml) is a web app that renders an interactive GUI for the OSCQuery server hosting it, and supports bidirectional streaming (the UI items in your browser/phone respond if another app/device sends OSC data to the server).
 * [OSCQuery.framework](https://github.com/lov/OSCQuery) is a Cocoa framework that supports the required portions of the OSCQuery protocol, but it doesn't support the optional portions (no websockets or bidirectional streaming).
+* [OSCQuery Inspector](https://github.com/gluon/oscq-inspector) is a desktop client for macOS, Windows and Linux.  It finds OSCQuery servers over Bonjour, shows their address space as a tree with a control for each value, and logs the OSC messages that go out and come back.
+* [LiveOSCQuery](https://github.com/gluon/LiveOSCQuery) is an OSCQuery server for Ableton Live.  It publishes the open Live set, supports bidirectional streaming, and follows the set as tracks and devices are added or removed.
 
 ## Background
 
